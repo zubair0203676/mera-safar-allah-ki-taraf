@@ -1,0 +1,706 @@
+/* =====================================
+   Mera Safar Allah Ki Taraf
+   Premium Islamic Journal
+===================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+
+    --green:#0F5132;
+    --green-light:#EAF7F0;
+
+    --gold:#C9A227;
+    --cream:#FFFDF7;
+
+    --border:#E5E5E5;
+
+    --text:#222;
+
+    --shadow:0 10px 35px rgba(0,0,0,.08);
+
+}
+
+body{
+
+    background:#E9ECEF;
+
+    font-family:"Noto Nastaliq Urdu", serif;
+
+    color:var(--text);
+
+    line-height:2.3;
+
+    direction:rtl;
+
+}
+
+/* =============================== */
+
+.page{
+
+    width:210mm;
+
+    min-height:297mm;
+
+    margin:50px auto;
+
+    background:#fff;
+
+    padding:40px;
+
+    box-shadow:var(--shadow);
+
+    border-radius:12px;
+
+}
+
+/* =============================== */
+
+section{
+
+    margin-bottom:45px;
+
+}
+
+/* =============================== */
+
+.hero{
+
+    text-align:center;
+
+    padding:60px 20px;
+
+    border-radius:20px;
+
+    background:linear-gradient(135deg,#0F5132,#1E7C57);
+
+    color:white;
+
+}
+
+/* =============================== */
+
+.badge{
+
+    display:inline-block;
+
+    background:white;
+
+    color:var(--green);
+
+    padding:8px 20px;
+
+    border-radius:50px;
+
+    font-size:14px;
+
+    margin-bottom:25px;
+
+    font-weight:bold;
+
+}
+
+/* =============================== */
+
+.hero h1{
+
+    font-size:50px;
+
+    margin-bottom:20px;
+
+    color:#FFD86B;
+
+}
+
+.hero h2{
+
+    font-size:28px;
+
+    font-weight:normal;
+
+    margin-bottom:30px;
+
+}
+
+.quote{
+
+    font-size:22px;
+
+    opacity:.95;
+
+}
+
+/* =============================== */
+
+.section-title{
+
+    display:inline-block;
+
+    padding:10px 22px;
+
+    background:var(--green);
+
+    color:white;
+
+    border-radius:30px;
+
+    margin-bottom:25px;
+
+    font-size:22px;
+
+}
+
+/* =============================== */
+
+.chapter{
+
+    font-size:20px;
+
+    color:var(--gold);
+
+    font-weight:bold;
+
+    margin-bottom:10px;
+
+}
+
+h3{
+
+    font-size:34px;
+
+    color:var(--green);
+
+    margin-bottom:20px;
+
+}
+
+h4{
+
+    color:var(--green);
+
+    margin-bottom:15px;
+
+    font-size:22px;
+
+}
+
+p{
+
+    font-size:21px;
+
+}
+
+/* =============================== */
+
+.card{
+
+    background:var(--green-light);
+
+    padding:30px;
+
+    border-right:7px solid var(--green);
+
+    border-radius:16px;
+
+}
+
+/* =============================== */
+
+.quran-box{
+
+    background:var(--cream);
+
+    border:2px solid #E9D7A3;
+
+    border-radius:18px;
+
+    padding:35px;
+
+    text-align:center;
+
+}
+
+.quran-box h3{
+
+    color:#000;
+
+    line-height:2.5;
+
+}
+
+/* =============================== */
+
+.check-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:16px;
+
+}
+
+.check-list label{
+
+    background:white;
+
+    border:1px solid var(--border);
+
+    padding:18px 22px;
+
+    border-radius:12px;
+
+    transition:.3s;
+
+}
+
+.check-list label:hover{
+
+    background:#F7FFF8;
+
+    border-color:var(--green);
+
+}
+
+/* =============================== */
+
+input[type=checkbox]{
+
+    width:22px;
+
+    height:22px;
+
+    margin-left:12px;
+
+    accent-color:var(--green);
+
+}
+
+/* =============================== */
+
+.grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:20px;
+
+}
+
+.grid label{
+
+    background:white;
+
+    border:1px solid var(--border);
+
+    padding:18px;
+
+    border-radius:12px;
+
+}
+
+/* =============================== */
+
+.journal{
+
+    background:#FAFAFA;
+
+    padding:35px;
+
+    border-radius:18px;
+
+}
+
+/* =============================== */
+
+.writing-box{
+
+    margin-top:30px;
+
+}
+
+.lines{
+
+    margin-top:12px;
+
+    height:140px;
+
+    border:1px solid #ddd;
+
+    border-radius:12px;
+
+    background:
+    repeating-linear-gradient(
+
+        white,
+
+        white 33px,
+
+        #E7E7E7 34px
+
+    );
+
+}
+
+/* =============================== */
+
+.dua{
+
+    background:#F6FBFF;
+
+    border-radius:20px;
+
+    padding:35px;
+
+}
+
+.dua hr{
+
+    margin:35px 0;
+
+    border:none;
+
+    height:1px;
+
+    background:#ddd;
+
+}
+
+/* =============================== */
+
+.promise{
+
+    background:linear-gradient(
+
+        white,
+
+        #F8FCF8
+
+    );
+
+    border:2px solid var(--green);
+
+    border-radius:20px;
+
+    padding:35px;
+
+}
+
+/* =============================== */
+
+footer{
+
+    margin-top:60px;
+
+    padding-top:30px;
+
+    border-top:2px solid #eee;
+
+    text-align:center;
+
+    color:#555;
+
+}
+
+/* =============================== */
+
+@media(max-width:900px){
+
+.page{
+
+width:100%;
+
+margin:0;
+
+padding:25px;
+
+border-radius:0;
+
+}
+
+.hero h1{
+
+font-size:38px;
+
+}
+
+.hero h2{
+
+font-size:22px;
+
+}
+
+.grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+/* =========================================
+   PRINT READY A4
+========================================= */
+
+@page{
+
+    size:A4;
+
+    margin:18mm;
+
+}
+
+/* ========================================= */
+
+@media print{
+
+html,
+body{
+
+    background:white !important;
+
+}
+
+/* Shadow ختم */
+
+.page{
+
+    width:100%;
+
+    min-height:auto;
+
+    margin:0;
+
+    padding:0;
+
+    border-radius:0;
+
+    box-shadow:none;
+
+}
+
+/* ہر سیکشن ٹوٹنے سے بچائیں */
+
+section{
+
+    break-inside:avoid;
+
+    page-break-inside:avoid;
+
+}
+
+/* ضرورت ہو تو نئے صفحے سے شروع کریں */
+
+.hero{
+
+    page-break-after:always;
+
+}
+
+.journal{
+
+    page-break-before:always;
+
+}
+
+.promise{
+
+    page-break-before:always;
+
+}
+
+footer{
+
+    page-break-before:always;
+
+}
+
+/* لنکس پر URL نہ دکھائیں */
+
+a[href]:after{
+
+    content:"";
+
+}
+
+/* رنگ پرنٹ ہوں */
+
+*{
+
+    -webkit-print-color-adjust:exact;
+
+    print-color-adjust:exact;
+
+}
+
+/* چیک باکس */
+
+input[type=checkbox]{
+
+    width:18px;
+
+    height:18px;
+
+}
+
+}
+
+/* =========================================
+   BEAUTIFUL DIVIDERS
+========================================= */
+
+.section-title{
+
+    position:relative;
+
+}
+
+.section-title::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:-20px;
+
+    right:-20px;
+
+    bottom:-12px;
+
+    height:2px;
+
+    background:linear-gradient(
+        to left,
+        transparent,
+        #C9A227,
+        transparent
+    );
+
+}
+
+/* =========================================
+   GOLD BORDER
+========================================= */
+
+.card,
+.quran-box,
+.promise,
+.dua{
+
+    position:relative;
+
+}
+
+.card::before,
+.quran-box::before,
+.promise::before,
+.dua::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:8px;
+
+    border:1px solid rgba(201,162,39,.25);
+
+    border-radius:14px;
+
+    pointer-events:none;
+
+}
+
+/* =========================================
+   HOVER EFFECT
+========================================= */
+
+.card,
+.dua,
+.promise,
+.quran-box{
+
+transition:.35s;
+
+}
+
+.card:hover,
+.dua:hover,
+.promise:hover,
+.quran-box:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+/* =========================================
+   WRITING AREA
+========================================= */
+
+.lines{
+
+padding:15px;
+
+}
+
+/* =========================================
+   HEADER DECORATION
+========================================= */
+
+.hero::after{
+
+content:"❈ ❈ ❈";
+
+display:block;
+
+margin-top:30px;
+
+font-size:28px;
+
+letter-spacing:8px;
+
+color:#FFD86B;
+
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer p{
+
+font-size:18px;
+
+line-height:2.2;
+
+}
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#0F5132;
+
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#F4F4F4;
+
+}
